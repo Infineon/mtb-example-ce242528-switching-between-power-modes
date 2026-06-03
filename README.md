@@ -5,7 +5,7 @@ This code example demonstrates how to transition Infineon's TRAVEO&trade; T2G MC
 
 [View this README on GitHub.](https://github.com/Infineon/mtb-example-ce242528-switching-between-power-modes)
 
-[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MjgiLCJTcGVjIE51bWJlciI6IjAwMi00MjUyOCIsIkRvYyBUaXRsZSI6IlBETDogU3dpdGNoaW5nIGJldHdlZW4gcG93ZXIgbW9kZXMiLCJyaWQiOiJrb2ppLm1penVtb3RvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4wLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
+[Provide feedback on this code example.](https://yourvoice.infineon.com/jfe/form/SV_1NTns53sK2yiljn?Q_EED=eyJVbmlxdWUgRG9jIElkIjoiQ0UyNDI1MjgiLCJTcGVjIE51bWJlciI6IjAwMi00MjUyOCIsIkRvYyBUaXRsZSI6IlBETDogU3dpdGNoaW5nIGJldHdlZW4gcG93ZXIgbW9kZXMiLCJyaWQiOiJrb2ppLm1penVtb3RvQGluZmluZW9uLmNvbSIsIkRvYyB2ZXJzaW9uIjoiMS4xLjAiLCJEb2MgTGFuZ3VhZ2UiOiJFbmdsaXNoIiwiRG9jIERpdmlzaW9uIjoiTUNEIiwiRG9jIEJVIjoiQVVUTyIsIkRvYyBGYW1pbHkiOiJBVVRPIE1DVSJ9)
 
 
 ## Requirements
@@ -270,6 +270,9 @@ PWM callback | Hibernate  | Nothing | Nothing | Stop PWM | Nothing
 <br>
 
 
+**Note:** [SystemCoreClockUpdate](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__system__functions.html#gae0c36a9591fe6e9c45ecb21a794f0f0f) function must be called before using some SysLib functions. if core clock is changed during application execution. This function gets core clock frequency and updates [SystemCoreClock](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#gaa3cd3e43291e81e795d642b79b6088e6), [cy_Hfclk0FreqHz](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#ga4bc88bcbc1ed608c76279ecb565b1f03), and [cy_PeriClkFreqHz](https://infineon.github.io/mtb-pdl-cat1/pdl_api_reference_manual/html/group__group__startup__config__globals.html#ga05a91295faafbe3095f7c51291fe4b1a).
+
+
 ## Related resources
 
 Resources  | Links
@@ -296,7 +299,7 @@ Document title: *CE242528* – *PDL: Switching between power modes*
  Version | Description of change
  ------- | ---------------------
  1.0.0   | New code example
-
+ 1.1.0   | Added Note in Design and implementation
 <br>
 
 
